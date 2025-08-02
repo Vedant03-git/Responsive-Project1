@@ -1,0 +1,811 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+main hr {
+  opacity: 50%;
+}
+main .section-top {
+  width: 100%;
+  padding: 1.5rem;
+}
+main .section-top .section-1 {
+  width: 100%;
+  padding-top: 3rem;
+}
+main .section-top .section-1 .heading-img {
+  width: 100%;
+  padding-bottom: 1rem;
+}
+main .section-top .section-1 .heading-img img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main .section-top .section-1 .heading-text {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  font-family: monospace;
+}
+main .section-top .section-1 .heading-text p {
+  font-size: 1.16em;
+}
+main .section-top .section-2 {
+  width: 100%;
+  padding-top: 1.7rem;
+}
+main .section-top .section-2 .img-1 {
+  width: 100%;
+}
+main .section-top .section-2 .img-1 img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  aspect-ratio: 1/1;
+}
+main .section-top .section-2 .section-brief {
+  width: 100%;
+  padding-top: 1.8rem;
+  padding-bottom: 1.5rem;
+}
+main .section-top .section-2 .section-brief h1 {
+  font-family: sans-serif;
+  font-weight: 100;
+  font-size: 2.5em;
+  line-height: 1;
+  opacity: 80%;
+}
+main .section-top .section-2 .section-brief p {
+  padding-top: 1.3rem;
+  font-family: monospace;
+  font-size: 1.54em;
+  line-height: 1.35;
+}
+main .section-top .section-2 .services {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding-top: 1.2rem;
+  gap: 1rem;
+}
+main .section-top .section-2 .services .service {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+main .section-top .section-2 .services .service p {
+  font-family: monospace;
+  font-size: 2.35em;
+  opacity: 70%;
+  font-weight: 50;
+}
+main .section-top .section-3 {
+  width: 100%;
+  padding-top: 2rem;
+}
+main .section-top .section-3 .img-2 {
+  width: 100%;
+}
+main .section-top .section-3 .img-2 img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  aspect-ratio: 1/1;
+}
+main .section-top .section-3 .section-detail {
+  width: 100%;
+  display: flex;
+  padding-top: 2rem;
+  gap: 1.2em;
+}
+main .section-top .section-3 .section-detail .section-vertical-text p {
+  writing-mode: vertical-rl;
+  font-family: monospace;
+  padding-top: 0.9em;
+  font-size: 1.2em;
+}
+main .section-top .section-3 .section-detail .section-heading-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1em;
+}
+main .section-top .section-3 .section-detail .section-heading-text h1 {
+  font-size: 3em;
+  font-weight: 100;
+  font-family: sans-serif;
+  opacity: 80%;
+}
+main .section-top .section-3 .section-detail .section-heading-text p {
+  font-family: monospace;
+  font-size: 1.58em;
+  line-height: 1.4;
+  opacity: 56%;
+  text-align: left;
+}
+main .section-top .section-4 {
+  width: 100%;
+  padding-top: 4rem;
+}
+main .section-top .section-4 h1 {
+  width: 100%;
+  font-family: sans-serif;
+  font-size: 2.6em;
+  padding-bottom: 1.5rem;
+  font-weight: 100;
+}
+main .section-top .section-4 .card {
+  width: 100%;
+  font-family: monospace;
+  padding-top: 1.1rem;
+  padding-bottom: 1.3rem;
+}
+main .section-top .section-4 .card .card-top {
+  width: 100%;
+}
+main .section-top .section-4 .card .card-top h2 {
+  font-size: 2.3em;
+  font-weight: 100;
+  opacity: 76%;
+}
+main .section-top .section-4 .card .card-top p {
+  padding-top: 0.6rem;
+  padding-bottom: 1.2rem;
+  font-size: 1.5em;
+  opacity: 50%;
+}
+main .section-top .section-4 .card .card-bottom {
+  width: 100%;
+  display: flex;
+}
+main .section-top .section-4 .card .card-bottom .circle-button {
+  width: 40px;
+  height: 40px;
+  background-color: black;
+  color: grey;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+main .section-top .section-4 .card .card-bottom .card-text {
+  padding-top: 0.56rem;
+  padding-left: 1rem;
+  font-size: 1.2em;
+}
+main .section-top .section-5 {
+  width: 100%;
+}
+main .section-top .section-5 .just-img {
+  width: 100%;
+  padding-top: 1.5rem;
+  padding-bottom: 2.3rem;
+}
+main .section-top .section-5 .just-img img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  aspect-ratio: 1/1;
+}
+main .section-selectedwork-clients {
+  width: 100;
+  padding: 1.5rem;
+}
+main .section-selectedwork-clients .section-6 {
+  width: 100%;
+}
+main .section-selectedwork-clients .section-6 h1 {
+  font-family: sans-serif;
+  font-weight: 100;
+  font-size: 3.2em;
+  font-stretch: semi-condensed;
+  text-align: center;
+}
+main .section-selectedwork-clients .section-6 .card-img {
+  width: 100%;
+  padding-top: 1.5rem;
+  padding-bottom: 1rem;
+}
+main .section-selectedwork-clients .section-6 .card-img img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  aspect-ratio: 1/1;
+}
+main .section-selectedwork-clients .section-6 .card-img2 {
+  width: 100%;
+  padding-top: 1.5rem;
+  padding-bottom: 1rem;
+  display: none;
+}
+main .section-selectedwork-clients .section-6 .card-img2 img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  aspect-ratio: 1/1;
+}
+main .section-selectedwork-clients .section-6 .card {
+  width: 100%;
+  font-family: monospace;
+  padding-top: 1.1rem;
+  padding-bottom: 1.3rem;
+}
+main .section-selectedwork-clients .section-6 .card .card-top {
+  width: 100%;
+}
+main .section-selectedwork-clients .section-6 .card .card-top h2 {
+  font-size: 3.1em;
+  font-weight: 100;
+  opacity: 70%;
+  font-stretch: extra-expanded;
+}
+main .section-selectedwork-clients .section-6 .card .card-top p {
+  padding-top: 0.6rem;
+  padding-bottom: 1.2rem;
+  font-size: 1.5em;
+  opacity: 50%;
+}
+main .section-selectedwork-clients .section-6 .card .card-bottom {
+  width: 100%;
+  display: flex;
+}
+main .section-selectedwork-clients .section-6 .card .card-bottom .circle-button {
+  width: 40px;
+  height: 40px;
+  background-color: black;
+  color: grey;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+main .section-selectedwork-clients .section-6 .card .card-bottom .card-text {
+  padding-top: 0.56rem;
+  padding-left: 1rem;
+  font-size: 1.2em;
+}
+main .section-selectedwork-clients .section-7 {
+  width: 100%;
+  padding-top: 2.4rem;
+  padding-bottom: 2rem;
+}
+main .section-selectedwork-clients .section-7 .clients-img {
+  width: 100%;
+  padding-bottom: 0.5rem;
+}
+main .section-selectedwork-clients .section-7 .clients-img img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main .section-selectedwork-clients .section-7 .clients {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding-bottom: 1.5rem;
+  padding-top: 1.5rem;
+}
+main .section-selectedwork-clients .section-7 .clients p {
+  font-family: monospace;
+  font-size: 1.3em;
+  opacity: 80%;
+}
+main .section-selectedwork-clients .section-7 .clients h1 {
+  font-family: sans-serif;
+  font-weight: 100;
+  font-size: 1.8em;
+}
+main .section-bottom {
+  width: 100%;
+  padding: 1.5rem;
+}
+main .section-bottom .section-8 {
+  width: 100%;
+  padding-top: 0.3rem;
+}
+main .section-bottom .section-8 .team-head {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  padding-bottom: 4rem;
+}
+main .section-bottom .section-8 .team-head h1 {
+  font-family: sans-serif;
+  font-size: 3em;
+  font-weight: 100;
+  opacity: 90%;
+}
+main .section-bottom .section-8 .team-head p {
+  font-family: monospace;
+  opacity: 80%;
+  font-size: 1.6em;
+  line-height: 1.75rem;
+}
+main .section-bottom .team-members {
+  width: 100%;
+  padding-bottom: 2.7rem;
+}
+main .section-bottom .team-members p {
+  font-family: sans-serif;
+  font-size: 1.6em;
+  font-weight: 300;
+}
+main .section-bottom .team-members .member-img {
+  width: 100%;
+  padding-top: 1rem;
+  padding-bottom: 0.8rem;
+}
+main .section-bottom .team-members .member-img img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  aspect-ratio: 3/4;
+}
+main .section-bottom .team-members .member-role {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+main .section-bottom .team-members .member-role p {
+  font-family: monospace;
+  font-size: 1.2em;
+}
+main .section-bottom .team-members .member-info {
+  width: 100%;
+  font-family: monospace;
+  font-size: 1.3em;
+  opacity: 50%;
+  line-height: 1.3;
+  padding-top: 1.3rem;
+}
+main .section-bottom .section-end {
+  width: 100%;
+  padding-top: 1.2rem;
+}
+main .section-bottom .section-end p {
+  font-family: monospace;
+  font-size: 1.1em;
+  padding-bottom: 1.5rem;
+}
+main .section-bottom .section-end h1 {
+  font-family: sans-serif;
+  font-size: 2.2em;
+  font-weight: 100;
+  padding-bottom: 1.5rem;
+}
+main .section-bottom .section-end .card-bottom {
+  width: 100%;
+  display: flex;
+}
+main .section-bottom .section-end .card-bottom .circle-button {
+  width: 40px;
+  height: 40px;
+  background-color: black;
+  color: grey;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+main .section-bottom .section-end .card-bottom .card-text {
+  padding-top: 0.56rem;
+  padding-left: 1rem;
+  font-size: 1.2em;
+}
+
+footer {
+  width: 100%;
+  background-color: #111111;
+}
+footer .footer-top {
+  width: 100%;
+  padding: 1.5rem;
+  padding-top: 5rem;
+  padding-bottom: 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+footer .footer-top .lets-create {
+  width: 100%;
+  padding-bottom: 1.5rem;
+}
+footer .footer-top .lets-create img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+footer .footer-top .text {
+  width: 100%;
+  padding-bottom: 1.3rem;
+}
+footer .footer-top .text p {
+  width: 100%;
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+  font-size: 2.28em;
+  font-weight: 100;
+}
+footer .footer-top .btn {
+  background-color: white;
+  width: 49%;
+  height: 36px;
+  display: flex;
+  padding: 1.2rem;
+  border-radius: 500px;
+  align-items: center;
+  gap: 1rem;
+}
+footer .footer-top .btn p {
+  color: black;
+  font-family: monospace;
+  font-size: 1.2em;
+}
+footer .footer-top .btn img {
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+footer .footer-bottom {
+  width: 100%;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+footer .footer-bottom .bottom-heading {
+  padding-top: 1.5rem;
+  padding-bottom: 1.3rem;
+}
+footer .footer-bottom .all-handles {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+footer .footer-bottom .all-handles .handles {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+footer .footer-bottom .all-handles .handles .handles-img {
+  width: 33px;
+  height: 33px;
+  border-radius: 50%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+footer .footer-bottom .all-handles .handles p {
+  font-family: monospace;
+  color: white;
+  font-size: 1.1em;
+}
+footer .footer-bottom .pages {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+  color: white;
+  padding-top: 1.7rem;
+  padding-bottom: 1.5rem;
+}
+footer .footer-bottom .pages h1 {
+  font-family: sans-serif;
+  font-weight: 100;
+  font-size: 1.1em;
+}
+footer .footer-bottom .pages p {
+  font-family: monospace;
+  font-size: 1.15em;
+}
+footer .footer-bottom .btn {
+  background-color: white;
+  width: 49%;
+  height: 36px;
+  display: flex;
+  padding: 1.2rem;
+  border-radius: 500px;
+  align-items: center;
+  gap: 1rem;
+}
+footer .footer-bottom .btn p {
+  color: black;
+  font-family: monospace;
+  font-size: 1em;
+}
+footer .footer-bottom .btn img {
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+footer .footer-bottom .to-top {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  color: white;
+  align-items: center;
+  gap: 1rem;
+}
+footer .footer-bottom .to-top img {
+  height: 35px;
+  width: 35px;
+  border-radius: 50%;
+  background-color: white;
+}
+footer .footer-bottom .to-top p {
+  font-family: monospace;
+  font-size: 1.1em;
+}
+
+@media (min-width: 780px) {
+  main .section-top {
+    padding: 4.5em;
+  }
+  main .section-top .section-1 {
+    gap: 1em;
+  }
+  main .section-top .section-1 .heading-text {
+    font-size: 1.06em;
+    opacity: 70%;
+  }
+  main .section-top .section-2 {
+    display: flex;
+    gap: 5em;
+    flex-direction: row-reverse;
+    margin-top: 2em;
+    margin-bottom: 2em;
+  }
+  main .section-top .section-2 .img-1 {
+    width: 52%;
+  }
+  main .section-top .section-2 .img-1 .img {
+    width: 100%;
+    aspect-ratio: 1/1;
+  }
+  main .section-top .section-2 .one {
+    width: 48%;
+  }
+  main .section-top .section-2 .one .section-brief h1 {
+    font-size: 5.5em;
+    font-weight: 100;
+  }
+  main .section-top .section-2 .one .section-brief p {
+    font-size: 2.05em;
+    opacity: 70%;
+  }
+  main .section-top .section-2 .one .services .service p {
+    font-size: 3em;
+  }
+  main .section-top .section-3 {
+    display: flex;
+    gap: 4em;
+    margin-bottom: 4em;
+  }
+  main .section-top .section-3 .img-2 {
+    width: 48%;
+  }
+  main .section-top .section-3 .section-detail {
+    flex-direction: row-reverse;
+  }
+  main .section-top .section-3 .section-detail .section-heading-text h1 {
+    font-size: 6em;
+    line-height: 1.1em;
+    font-weight: 100;
+  }
+  main .section-top .section-3 .section-detail .section-heading-text p {
+    width: 70%;
+    font-size: 1.7em;
+    margin-top: auto;
+    margin-bottom: 1.5em;
+    line-height: 1.5em;
+  }
+  main .section-top .section-merge {
+    display: flex;
+    gap: 4.5em;
+  }
+  main .section-top .section-merge .section-4 h1 {
+    font-size: 6.3em;
+    font-weight: lighter;
+    line-height: 1.1em;
+  }
+  main .section-top .section-merge .section-4 .card-1 {
+    grid-area: a;
+  }
+  main .section-top .section-merge .section-4 .card-2 {
+    grid-area: b;
+  }
+  main .section-top .section-merge .section-4 .card-3 {
+    grid-area: c;
+  }
+  main .section-top .section-merge .section-4 .card-4 {
+    grid-area: d;
+  }
+  main .section-top .section-merge .section-4 .cards {
+    display: grid;
+    gap: 2em;
+    grid-template-areas: "a b" "c d";
+  }
+  main .section-top .section-merge .section-4 .card {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+  }
+  main .section-top .section-merge .section-4 .card .card-top p {
+    line-height: 1.4em;
+  }
+  main .section-top .section-merge .section-5 {
+    width: 110%;
+  }
+  main .section-selectedwork-clients {
+    padding: 4.5em;
+  }
+  main .section-selectedwork-clients .section-6 {
+    margin-top: -2em;
+  }
+  main .section-selectedwork-clients .section-6 h1 {
+    font-size: 13.5em;
+    font-weight: lighter;
+  }
+  main .section-selectedwork-clients .section-6 .upper-portion {
+    width: 100%;
+    display: flex;
+    gap: 2.3em;
+  }
+  main .section-selectedwork-clients .section-6 .upper-portion .card {
+    width: 32%;
+    padding: 3em;
+    padding-right: 3em;
+    padding-left: 3em;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  main .section-selectedwork-clients .section-6 .upper-portion .card .card-top h2 {
+    font-size: 7em;
+  }
+  main .section-selectedwork-clients .section-6 .upper-portion .card .card-top p {
+    opacity: 80%;
+  }
+  main .section-selectedwork-clients .section-6 .upper-portion .card-img {
+    width: 31.6%;
+  }
+  main .section-selectedwork-clients .section-6 .upper-portion .card-img2 {
+    display: initial;
+    width: 31.6%;
+  }
+  main .section-selectedwork-clients .section-6 .lower-portion {
+    width: 100%;
+    display: flex;
+    gap: 2.3em;
+    flex-direction: row-reverse;
+  }
+  main .section-selectedwork-clients .section-6 .lower-portion .card {
+    width: 32%;
+    padding: 3em;
+    padding-right: 3em;
+    padding-left: 3em;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  main .section-selectedwork-clients .section-6 .lower-portion .card .card-top h2 {
+    font-size: 7em;
+  }
+  main .section-selectedwork-clients .section-6 .lower-portion .card .card-top p {
+    opacity: 80%;
+  }
+  main .section-selectedwork-clients .section-6 .lower-portion .card-img {
+    width: 31.6%;
+  }
+  main .section-selectedwork-clients .section-6 .lower-portion .card-img2 {
+    display: initial;
+    width: 31.6%;
+  }
+  main .section-selectedwork-clients .section-7 {
+    width: 55%;
+    align-items: flex-start;
+    margin-top: 3em;
+    margin-bottom: 3em;
+  }
+  main .section-selectedwork-clients .section-7 .clients-img {
+    width: 55%;
+    margin-bottom: 2em;
+  }
+  main .section-selectedwork-clients .section-7 .clients {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  main .section-selectedwork-clients .section-7 .clients h1 {
+    font-size: 2em;
+  }
+  main .section-bottom {
+    padding: 4.5em;
+  }
+  main .section-bottom .section-8 .team-head {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  main .section-bottom .section-8 .team-head h1 {
+    font-size: 8.8em;
+    width: 50%;
+  }
+  main .section-bottom .section-8 .team-head p {
+    width: 48%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.72em;
+    letter-spacing: 0.1px;
+    line-height: 1.3em;
+  }
+  main .section-bottom .section-9 {
+    display: flex;
+    gap: 4em;
+    margin-top: 1.5em;
+    margin-bottom: 4em;
+  }
+  main .section-bottom .section-9 .team-members .member-info {
+    font-size: 1.5em;
+  }
+  main .section-bottom .section-end {
+    width: 55%;
+    margin-bottom: 4em;
+  }
+  main .section-bottom .section-end p {
+    font-size: 1.3em;
+  }
+  main .section-bottom .section-end h1 {
+    font-size: 4.85em;
+  }
+  main .section-bottom .section-end .card-text p {
+    font-size: 1.05em;
+  }
+  footer {
+    padding: 4.5em;
+  }
+  footer .footer-top {
+    gap: 2em;
+    margin-bottom: 4em;
+  }
+  footer .footer-top .text {
+    width: 70%;
+  }
+  footer .footer-top .text p {
+    font-size: 4em;
+  }
+  footer .footer-top .btn {
+    width: 200px;
+    align-items: center;
+    justify-content: center;
+  }
+  footer .footer-bottom {
+    display: flex;
+    flex-direction: row;
+    gap: 3em;
+  }
+  footer .footer-bottom .btn {
+    width: 400px;
+  }
+}/*# sourceMappingURL=style.css.map */
